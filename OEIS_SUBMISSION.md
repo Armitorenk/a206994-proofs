@@ -16,7 +16,6 @@ Change "Empirical: " to nothing in the FORMULA line, and add this COMMENT (adjus
 LINK: `Armağan Aydoğan (with AI assistance: Claude, Anthropic), <a href="https://github.com/Armitorenk/a206994-proofs">Proofs of the column recurrences of A206994</a>, 2026.`
 
 (The author line says that the work was done with AI assistance.)
-AI assistance.)
 
 ## A206992 and A206993
 
