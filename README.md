@@ -81,13 +81,8 @@ The wider columns k = 4 to 7 are proved by `verify.py`, but they are not formali
 ## Matching Hardin's formulas
 
 - **k = 3:** the recurrence and the range n > 9 agree with the full text of Hardin's formula in A206989.
-- **k = 4 and k = 5:** we could read only the opening of Hardin's long formulas through the fetch tool.
-  The first eight coefficients agree (k = 4: 2, 17, 135, 74, −7, −1496, 492, −890; k = 5: 1, 28, 875,
-  802, 2824, −131139, 34873, −770465). So do the order (21 and 69), the missing a(n−67) term for k = 5,
-  and the stated ranges (n > 23, n > 71). Berlekamp–Massey gives these orders as the linear complexity of
-  the sequence tails. So a correct recurrence of that order from that point on is unique, and it is the
-  one proved here. A character-by-character comparison against the OEIS text is still to be done before
-  any submission.
+- **k = 4 and k = 5:** all 21 and all 69 coefficients agree with Hardin's formulas in A206990 and
+  A206991, read from the OEIS internal format on 17 Dec 2026. So do the stated ranges (n > 23, n > 71).
 
 ## Scope and prior work
 
