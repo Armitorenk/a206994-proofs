@@ -57,6 +57,27 @@ A206992 (k=6): order 192, valid for n >= 195 (fails at n = 194: True), 587 trans
 A206993 (k=7): order 585, valid for n >= 588 (fails at n = 587: True), 1650 transfer states, checked n = 588..2237: True, OEIS data match: True -> PROVED
 ```
 
+## Lean 4 proof for A206989
+
+[`lean/A206989.lean`](lean/A206989.lean) proves Hardin's formula for A206989 in Lean 4 with Mathlib.
+It contains no `sorry`. The statement is about the OEIS definition itself: the number of good
+`Fin n → Fin 3 → Bool` arrays.
+
+- `a206989_recurrence`: for every n ≥ 10, a(n) = 3a(n−1) + 5a(n−2) + 11a(n−3) − 5a(n−4) + a(n−5) − 3a(n−6) + a(n−7).
+- `a206989_fails_at_9`: the recurrence fails at n = 9.
+- `a_two`, `a_three`, `a_four`: a(2) = 49, a(3) = 174, a(4) = 840, as in the OEIS data.
+
+`#print axioms` reports only `propext`, `Classical.choice` and `Quot.sound`. The proof works in three
+steps. First, it proves the transfer recursion on the first two rows (`G_succ`). Second, it checks one
+fixed vector identity, Q(M)·M·v₀ = 0, in the kernel (`E_zero`). Third, linearity carries that identity
+to every n (`E_eq_zero`).
+
+```sh
+cd lean && lake exe cache get && lake env lean A206989.lean   # Lean v4.34.1, Mathlib d13f23b
+```
+
+The wider columns k = 4 to 7 are proved by `verify.py`, but they are not formalized in Lean.
+
 ## Matching Hardin's formulas
 
 - **k = 3:** the recurrence and the range n > 9 agree with the full text of Hardin's formula in A206989.
