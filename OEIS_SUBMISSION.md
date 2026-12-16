@@ -13,9 +13,9 @@ Change "Empirical: " to nothing in the FORMULA line, and add this COMMENT (adjus
 > satisfies the recurrence given by the characteristic polynomial of M, and it vanishes on 26 [74; 209]
 > consecutive values. See the link. For A206989 the proof is also machine-checked in Lean 4.
 
-LINK: `<ADINIZ SOYADINIZ> (with AI assistance: Claude, Anthropic), <a href="https://github.com/Armitorenk/a206994-proofs">Proofs of the column recurrences of A206994</a>, 2026.`
+LINK: `Armağan Aydoğan (with AI assistance: Claude, Anthropic), <a href="https://github.com/Armitorenk/a206994-proofs">Proofs of the column recurrences of A206994</a>, 2026.`
 
-(Write the author line the way you want to be credited. It should say that the work was done with
+(The author line says that the work was done with AI assistance.)
 AI assistance.)
 
 ## A206992 and A206993
