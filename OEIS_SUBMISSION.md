@@ -1,5 +1,7 @@
 # Draft OEIS edits
 
+Note (19 Dec 2026): Quantavane (Arhan Canli) proved the formulas of A206989–A206991 in Lean before this work. Any comment on those three entries must credit https://github.com/arhancanli/quantavane-lean-records and https://github.com/arhancanli/quantavane-oeis-lean. The new formulas are those for A206992 and A206993.
+
 These edits are for a registered OEIS account holder to submit. Each one adds a short proof note in the
 OEIS style, as a comment, or as a formula for an entry that has none.
 

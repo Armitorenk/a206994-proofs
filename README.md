@@ -8,9 +8,9 @@ k = 3, 4, 5, 6, 7:
 
 | Column | OEIS | Status on OEIS (checked 17 Dec 2026) | Result here |
 |---|---|---|---|
-| k = 3 | [A206989](https://oeis.org/A206989) | Empirical recurrence of order 7, "for n>9" | **Proved**, for n ≥ 10, and it fails at n = 9 |
-| k = 4 | [A206990](https://oeis.org/A206990) | Empirical recurrence of order 21, "for n>23" | **Proved**, for n ≥ 24, and it fails at n = 23 |
-| k = 5 | [A206991](https://oeis.org/A206991) | Empirical recurrence of order 69, "for n>71" | **Proved**, for n ≥ 72, and it fails at n = 71 |
+| k = 3 | [A206989](https://oeis.org/A206989) | Empirical recurrence of order 7, "for n>9" | Proved, for n ≥ 10, and it fails at n = 9 (proved earlier by Quantavane, see below) |
+| k = 4 | [A206990](https://oeis.org/A206990) | Empirical recurrence of order 21, "for n>23" | Proved, for n ≥ 24, and it fails at n = 23 (earlier by Quantavane) |
+| k = 5 | [A206991](https://oeis.org/A206991) | Empirical recurrence of order 69, "for n>71" | Proved, for n ≥ 72, and it fails at n = 71 (earlier by Quantavane) |
 | k = 6 | [A206992](https://oeis.org/A206992) | No formula | **New:** a recurrence of order 192, valid for n ≥ 195 |
 | k = 7 | [A206993](https://oeis.org/A206993) | No formula | **New:** a recurrence of order 585, valid for n ≥ 588 |
 
@@ -86,18 +86,23 @@ The wider columns k = 4 to 7 are proved by `verify.py`, but they are not formali
 
 ## Scope and prior work
 
-This is a **routine transfer-matrix result**, not new mathematics in method. Rational generating
-functions are guaranteed for such counts in general, for example by Theorem 2 of Ekhad, Zeilberger et
-al., *The (Symbolic and Numeric) Computational Challenges of Counting 0-1 Balanced Matrices*,
-arXiv:2410.07435. That paper does not compute the 000/111 case.
+**Prior proofs of A206989–A206991 (found on 19 Dec 2026, after this work was done).** Arhan Canli (Quantavane)
+proved these earlier:
 
-Searches on 17 Dec 2026 found no proof of these recurrences and no formula for k = 6 or 7: the OEIS
-entries, GitHub and the web, and the arXiv paper above. The OEIS revision histories could not be read
-with the tools used (robots.txt). The only other citation of A206994 found is the reference in Kaji,
-Derouet-Jourdan and Ochiai, *Dappled tiling*, arXiv:1607.06138.
+- [quantavane-lean-records](https://github.com/arhancanli/quantavane-lean-records), file
+  `oeis-extensions/hardin-strip/avoid/A206989.lean` (last commit 13 Dec 2026): a Lean 4 proof of Hardin's A206989
+  formula for the array count itself.
+- [quantavane-oeis-lean](https://github.com/arhancanli/quantavane-oeis-lean): Lean 4 proofs of the A206990 formula
+  (19 Nov 2026) and the A206991 formula (12 Dec 2026). They are stated for the transfer-matrix count. The link to the
+  array count is not formalized there.
 
-Proofs of Hardin's empirical recurrences for other OEIS families are being posted by many people in late
-2026 (for example the-omega-institute/trureturing, het4rk, shep-analytics, mathesis-papers). This
-repository claims nothing beyond the five columns above.
+So the proofs of Hardin's three formulas here are **independent but not first**. No priority is claimed for them.
+
+**New here:** the recurrences for A206992 (k = 6, order 192, n ≥ 195) and A206993 (k = 7, order 585, n ≥ 588). The
+OEIS has no formula for these two columns, and none was found in the Quantavane repositories or elsewhere (search
+of 19 Dec 2026).
+
+This is a **routine transfer-matrix result**, not new mathematics in method. Rational generating functions are
+guaranteed for such counts in general, for example by Theorem 2 of Ekhad, Zeilberger et al., arXiv:2410.07435.
 
 Produced with AI assistance (Claude, Anthropic).
